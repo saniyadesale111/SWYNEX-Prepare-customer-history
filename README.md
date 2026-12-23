@@ -6,7 +6,7 @@ This repository contains the completed work for **Task 1: Prepare customer histo
 ## Files Included
 - `practice-data.csv` — Original supplied synthetic dataset (160 rows, 6 columns)
 - `data-dictionary.csv` — Field descriptions and units
-- `prepare_customer_history.ipynb` — Google Colab / Jupyter Notebook for inspection, validation, group-aware splitting, and encoding
+- `task1_prepare_customer_history.ipynb` — Google Colab / Jupyter Notebook for inspection, validation, group-aware splitting, and encoding
 - `clean_customer_history.csv` — Output clean dataset with `split` label and one-hot encoded contract columns (`contract_Annual`, `contract_Monthly`, `contract_Quarterly`)
 - `split_plan.csv` — Train/test split plan grouped by `customer_id`
 - `validation_results.csv` — Completed validation log (T01, T02, T03)
